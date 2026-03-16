@@ -1,0 +1,93 @@
+<!-- <div class="weather-container">
+
+  <div class="search-box">
+    <input
+      type="text"
+      [(ngModel)]="city"
+      placeholder="Enter city name"
+    />
+
+    <button (click)="searchWeather()">
+      Search
+    </button>
+  </div>
+
+  <div *ngIf="weatherData" class="weather-card">
+
+    <h2 class="city">{{ weatherData.city }}</h2>
+
+    <div class="weather-info">
+      <div class="info">
+        <span class="label">Temperature</span>
+        <span class="value">{{ weatherData.temperature }} °C</span>
+      </div>
+
+      <div class="info">
+        <span class="label">Humidity</span>
+        <span class="value">{{ weatherData.humidity }} %</span>
+      </div>
+
+      <div class="info">
+        <span class="label">Condition</span>
+        <span class="value">{{ weatherData.description }}</span>
+      </div>
+    </div>
+
+  </div>
+
+</div> -->
+
+
+<div class="weather-page">
+
+  <div class="search-box">
+
+    <input
+      type="text"
+      [(ngModel)]="city"
+      placeholder="Search city..."
+    />
+
+    <button (click)="searchWeather()">Search</button>
+
+  </div>
+
+  <div *ngIf="weatherData" class="weather-card">
+
+      <div class="weather-top">
+
+          <div class="temp">
+            {{ weatherData.temperature }}°
+          </div>
+
+          <div class="icon">
+            ☁️
+          </div>
+
+      </div>
+
+      <div class="city">
+        {{ weatherData.city }}
+      </div>
+
+      <div class="condition">
+        {{ weatherData.description }}
+      </div>
+
+      <div class="weather-details">
+
+          <div class="detail">
+            <span>Humidity</span>
+            <span>{{ weatherData.humidity }}%</span>
+          </div>
+
+          <div class="detail">
+            <span>Temperature</span>
+            <span>{{ weatherData.temperature }}°C</span>
+          </div>
+
+      </div>
+
+  </div>
+
+</div>
